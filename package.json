@@ -1,0 +1,30 @@
+{
+  "name": "cie-console",
+  "version": "2.16.0-phase1",
+  "private": true,
+  "description": "CIE Console backend — Phase 1 skeleton (Express + SQL Server 2019 Express).",
+  "main": "server.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node src/db/seed.js",
+    "sbom": "npm sbom --sbom-format=cyclonedx > sbom.json"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "connect-mssql-v2": "0.0.0-REPLACE-AT-INSTALL",
+    "express": "5.2.1",
+    "express-session": "0.0.0-REPLACE-AT-INSTALL",
+    "helmet": "8.1.0",
+    "ldapts": "0.0.0-REPLACE-AT-INSTALL",
+    "mssql": "0.0.0-REPLACE-AT-INSTALL",
+    "node-schedule": "2.1.1",
+    "winston": "0.0.0-REPLACE-AT-INSTALL"
+  },
+  "devDependencies": {
+    "nodemon": "0.0.0-REPLACE-AT-INSTALL"
+  }
+}

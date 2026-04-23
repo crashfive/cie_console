@@ -1,0 +1,29 @@
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnp.*
+.npm/
+
+# Secrets & local overrides
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Sessions (DB-backed, but directory kept in tree)
+sessions/*
+!sessions/.gitkeep
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+coverage/
+*.tgz
